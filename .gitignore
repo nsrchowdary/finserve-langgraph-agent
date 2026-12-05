@@ -1,0 +1,19 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local databases & OS files
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
